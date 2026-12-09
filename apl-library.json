@@ -1,20 +1,20 @@
 {
-  "name": "mcstatus",
-  "package": "mcstatus",
-  "version": "1.0.0",
-  "title": "مكتبة mcstatus — مكتبة mcstatus للغة APL للغة APL",
-  "description": "مكتبة mcstatus للغة APL. كلمات عربية للغة APL تلف حزمة mcstatus.",
-  "entry": "mcstatus_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mcstatus"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mcstatus"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mcstatus"
+ "name": "mcstatus",
+ "package": "mcstatus",
+ "version": "1.0.0",
+ "title": "مكتبة mcstatus للغة APL",
+ "description": "مكتبة mcstatus للغة APL. كلمات عربية للغة APL تلف حزمة mcstatus.",
+ "entry": "mcstatus_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mcstatus"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mcstatus"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mcstatus"
 }
